@@ -15,17 +15,6 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Slifronic&label=Profile%20views&color=4c7547&style=flat-square">
 </p>
 
-### About me
-
-I study business at De Anza College in Cupertino. I help run De Anza's business club, built the Org System it runs on and the Open Rooms map, and I'm rebuilding SycaMore Live, volunteer hours that anyone can check online.
-
-Most of what I build starts as a problem in a club or a class: no room to meet in, a deadline buried in a group chat, volunteer hours nobody can verify.
-
-- **2nd in the nation** at FBLA, Entrepreneurship
-- **100+ members** run on my Org System
-- **4.0 GPA** in Business Administration
-- **Eagle Scout**, 2025
-
 ### Things I've built
 
 <p>
@@ -38,6 +27,17 @@ Most of what I build starts as a problem in a club or a class: no room to meet i
 </p>
 
 Also on the shelf: [Lichen](https://apps.bryantvo.me/lichen) (Claude usage in the Mac notch), [The Trail](https://grove-kanban-zeta.vercel.app/demo) (a task board drawn as a trail map), [Regrow](https://regrow.slifronic.workers.dev) (a co-op climate clicker) and [Peppermint](https://peppermint-azure.vercel.app) (icebreakers for VSA meetings). The full list lives on [bryantvo.me](https://bryantvo.me).
+
+### About me
+
+I study business at De Anza College in Cupertino and help run its business club, PBL. I built the Org System the club runs on and the Open Rooms map, and I'm rebuilding SycaMore Live so anyone can check a volunteer's hours.
+
+Most of what I build starts as a problem in a club or a class: no room to meet in, a deadline buried in a group chat, volunteer hours nobody can verify.
+
+- **2nd in the nation** at FBLA, Entrepreneurship
+- **100+ members** run on my Org System
+- **4.0 GPA** in Business Administration
+- **Eagle Scout**, 2025
 
 ### What I build with
 

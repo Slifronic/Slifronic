@@ -93,8 +93,11 @@ const frame = (W, H, body, aria) =>
 function activity() {
   const W = 480, H = 236;
   let b = label(G.labels.activity, 28, 44, C.text2);
-  const cols = [[total, 'contrib'], [current, 'current'], [longest, 'longest']];
-  const colX = [28, 188, 330];
+  // streaks stay out of the card: steady weekly work reads better than a short daily run
+  const activeDays = days.filter((d) => d.contributionCount > 0).length;
+  const bestWeek = Math.max(0, ...weeks);
+  const cols = [[total, 'contrib'], [activeDays, 'current'], [bestWeek, 'longest']];
+  const colX = [28, 170, 312];
   cols.forEach(([n, key], j) => {
     b += glyphRun(G.digits, fmt(n), 44, colX[j], 102, C.text);
     b += label(G.labels[key], colX[j] + 1, 126, C.text3);
@@ -108,7 +111,7 @@ function activity() {
     const fill = n ? (n / max > 0.5 ? C.sprout : '#6e9a4f') : C.empty;
     b += `<rect x="${(28 + j * bw).toFixed(1)}" y="${(base - h).toFixed(1)}" width="${(bw - 1.5).toFixed(1)}" height="${h.toFixed(1)}" rx="1" fill="${fill}"/>`;
   });
-  return frame(W, H, b, `${fmt(total)} contributions this year, ${current} day current streak, ${longest} day longest streak`);
+  return frame(W, H, b, `${fmt(total)} contributions in the past year, ${activeDays} days with commits, ${bestWeek} in my busiest week`);
 }
 
 function languages() {

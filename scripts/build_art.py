@@ -228,10 +228,10 @@ def card(pid, name, lines, stack, kind, hue):
     t, w = text(GAMBETTA, name, 28, 28, 52, TEXT, track=-0.015)
     parts.append(t)
     for i, ln in enumerate(lines):
-        t, w = text(SWITZER, ln, 17, 28, 88 + i * 24, TEXT2)
-        assert w < 340, (pid, ln, w)
+        t, w = text(SWITZER, ln, 18, 28, 90 + i * 25, TEXT2)
+        assert w < 352, (pid, ln, w)
         parts.append(t)
-    t, _ = text(SWITZER, stack.replace(" · ", ", "), 15, 28, 144, TEXT3)
+    t, _ = text(SWITZER, stack.replace(" · ", ", "), 16, 28, 146, TEXT3)
     parts.append(t)
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
            f'aria-label="{name}: {" ".join(lines)}">{"".join(parts)}</svg>')
@@ -249,8 +249,8 @@ def glyph_table():
     labels = {}
     for key, (face, s, size) in {
         "contrib": (SWITZER, "contributions", 15),
-        "current": (SWITZER, "day streak now", 15),
-        "longest": (SWITZER, "longest streak", 15),
+        "current": (SWITZER, "days with commits", 15),
+        "longest": (SWITZER, "in my busiest week", 15),
         "repos": (SWITZER, "public repos", 15),
         "activity": (SWITZER_MED, "My last 12 months on GitHub", 17),
         "langs": (SWITZER_MED, "Languages across my repos", 17),
