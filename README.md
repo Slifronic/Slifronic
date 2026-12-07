@@ -30,14 +30,15 @@ Also on the shelf: [Lichen](https://apps.bryantvo.me/lichen) (Claude usage in th
 
 ### About me
 
-I study business at De Anza College in Cupertino and help run its business club, PBL. I built the Org System the club runs on and the Open Rooms map, and I'm rebuilding SycaMore Live so anyone can check a volunteer's hours.
+I study business at De Anza College in Cupertino and help run its business club, PBL. I built the Org System the club runs on and the Open Rooms map, and I'm rebuilding SycaMore Live so anyone can check a volunteer's hours. Along the way I've kept a 4.0 GPA in Business Administration.
 
 Most of what I build starts as a problem in a club or a class: no room to meet in, a deadline buried in a group chat, volunteer hours nobody can verify.
 
-- **2nd in the nation** at FBLA, Entrepreneurship
-- **100+ members** run on my Org System
-- **4.0 GPA** in Business Administration
-- **Eagle Scout**, 2025
+<a href="https://bryantvo.me"><img src="assets/tiles.svg" alt="2nd in the nation at FBLA Entrepreneurship. 100+ members run on the Org System I built. Eagle Scout, 2025." width="100%"></a>
+
+### What I'm coding
+
+<a href="https://github.com/Slifronic?tab=repositories"><img src="https://raw.githubusercontent.com/Slifronic/Slifronic/output/coding.svg" alt="My three most recently pushed public repos" width="100%"></a>
 
 ### What I build with
 
@@ -46,6 +47,8 @@ Most of what I build starts as a problem in a club or a class: no room to meet i
 </p>
 
 ### Activity
+
+<img src="https://raw.githubusercontent.com/Slifronic/Slifronic/output/heatmap.svg" alt="My contribution calendar for the past year, drawn as voxel blocks" width="100%">
 
 <p>
   <img src="https://raw.githubusercontent.com/Slifronic/Slifronic/output/activity.svg" alt="Contributions and streaks over the past year" width="49%">

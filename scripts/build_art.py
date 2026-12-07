@@ -243,18 +243,22 @@ def glyph_table():
     """Fixed label strings and digit glyphs, as outlines, so the Action never needs font files."""
     k = 1 / GAMBETTA_REG.upem
     digits = {}
-    for ch in "0123456789,+":
+    for ch in "0123456789,+/ ":
         d, w = GAMBETTA_REG.run(ch, 1000, 0, 0)
         digits[ch] = {"d": d, "w": round(w, 1)}
     labels = {}
     for key, (face, s, size) in {
         "contrib": (SWITZER, "contributions", 15),
-        "current": (SWITZER, "days with commits", 15),
-        "longest": (SWITZER, "in my busiest week", 15),
-        "repos": (SWITZER, "public repos", 15),
+        "days": (SWITZER, "days with a commit", 15),
+        "busiest": (SWITZER, "on my busiest day", 15),
         "activity": (SWITZER_MED, "My last 12 months on GitHub", 17),
         "langs": (SWITZER_MED, "Languages across my repos", 17),
         "updated": (SWITZER, "Updated daily by a GitHub Action", 13),
+        "every": (SWITZER_MED, "Every day, in green", 17),
+        "refreshed": (SWITZER, "One block per day. Taller means more commits.", 13),
+        "less": (SWITZER, "less", 13),
+        "more": (SWITZER, "more", 13),
+        **{f"m{i}": (SWITZER, m, 13) for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())},
     }.items():
         d, w = face.run(s, size, 0, 0)
         labels[key] = {"d": d, "w": round(w, 1)}
@@ -274,7 +278,36 @@ LANGS = ["JavaScript", "TypeScript", "Python", "HTML", "CSS", "Swift", "Shell", 
          "PLpgSQL", "Objective-C", "Lua", "Dart", "Other"]
 
 
+# ---------- stat tiles (from the "one prompt" GitHub reel: three bold blocks) ----------
+TILES = [
+    ("Compete", "2nd in the nation", "FBLA, Entrepreneurship", VERDANT, "#fafcfa", "#f3f7f3"),
+    ("Lead", "100+ members", "run on the Org System I built", SPROUT, FOREST, "#29412e"),
+    ("Serve", "Eagle Scout", "Earned in 2025", CANOPY, TEXT, TEXT2),
+]
+
+
+def tiles():
+    W, H, gap = 960, 176, 16
+    tw = (W - 2 * gap) / 3
+    parts = []
+    for i, (kicker, big, small, fill, ink, ink2) in enumerate(TILES):
+        x = i * (tw + gap)
+        parts.append(f'<rect x="{x:.1f}" y="0" width="{tw:.1f}" height="{H}" rx="4" fill="{fill}"/>')
+        t, _ = text(SWITZER_MED, kicker, 16, x + 24, 40, ink2)
+        parts.append(t)
+        t, w = text(GAMBETTA, big, 36, x + 24, 104, ink, track=-0.02)
+        assert w < tw - 40, (big, w)
+        parts.append(t)
+        t, _ = text(SWITZER, small, 17, x + 24, 140, ink2)
+        parts.append(t)
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
+           f'aria-label="2nd in the nation at FBLA Entrepreneurship. 100+ members run on the Org System I built. Eagle Scout, 2025.">'
+           f'{"".join(parts)}</svg>')
+    (ROOT / "assets/tiles.svg").write_text(svg)
+
+
 if __name__ == "__main__":
+    tiles()
     banner()
     for p in PROJECTS:
         card(*p)
