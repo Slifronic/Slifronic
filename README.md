@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://bryantvo.me"><img alt="Portfolio: bryantvo.me" src="https://img.shields.io/badge/Portfolio-bryantvo.me-b2cb94?style=flat-square&logo=leaflet&logoColor=e4eae2&labelColor=0e1d13"></a>
-  <a href="https://www.linkedin.com/in/bryant-vo-175828248"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Bryant%20Vo-b2cb94?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2U0ZWFlMiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU1di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEyIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTJ6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=&labelColor=0e1d13"></a>
-  <a href="https://www.instagram.com/bryguy.vo/"><img alt="Instagram: @bryguy.vo" src="https://img.shields.io/badge/Instagram-%40bryguy.vo-b2cb94?style=flat-square&logo=instagram&logoColor=e4eae2&labelColor=0e1d13"></a>
-  <a href="mailto:bryguy.vo@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-b2cb94?style=flat-square&logo=maildotru&logoColor=e4eae2&labelColor=0e1d13"></a>
+  <a href="https://bryantvo.me"><img alt="Portfolio: bryantvo.me" src="assets/badges/portfolio.svg"></a>
+  <a href="https://www.linkedin.com/in/bryant-vo-175828248"><img alt="LinkedIn" src="assets/badges/linkedin.svg"></a>
+  <a href="https://www.instagram.com/bryguy.vo/"><img alt="Instagram: @bryguy.vo" src="assets/badges/instagram.svg"></a>
+  <a href="mailto:bryguy.vo@gmail.com"><img alt="Email" src="assets/badges/email.svg"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Slifronic&label=Profile%20views&color=4c7547&style=flat-square">
 </p>
 
