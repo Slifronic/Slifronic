@@ -60,9 +60,11 @@ export function dots(W, H, step = 24, fill = C.grid) {
     `<rect width="${W}" height="${H}" rx="6" fill="url(#dots)"/>`;
 }
 
-export const GROW_CSS = '.v{opacity:0;animation:grow .55s cubic-bezier(.23,1,.32,1) forwards}' +
+// fill-mode both: hidden only while the animation runs, so a renderer that skips SVG animation
+// still shows everything
+export const GROW_CSS = '.v{animation:grow .55s cubic-bezier(.23,1,.32,1) both}' +
   '@keyframes grow{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}' +
-  '@media (prefers-reduced-motion:reduce){.v{animation:none;opacity:1}}';
+  '@media (prefers-reduced-motion:reduce){.v{animation:none}}';
 
 // ---------- voxels lit with code ----------
 // vox: Map key "x,y,z" -> { col, delay }. Isometric, painter-sorted, hidden faces culled.

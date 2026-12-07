@@ -24,8 +24,8 @@ function decode(word, x, y, size, { start = 250, per = 55, frames = 5, frameMs =
     out += `<text class="fin" x="${cx.toFixed(1)}" y="${y}" font-size="${size}" font-weight="${weight}" fill="${fill}" style="animation-delay:${settle}ms">${esc(ch)}</text>`;
   });
   css = `.fr{opacity:0;animation:flash ${frameMs}ms linear 1}@keyframes flash{0%,99%{opacity:1}100%{opacity:0}}` +
-    '.fin{opacity:0;animation:on 1ms linear forwards}@keyframes on{to{opacity:1}}' +
-    '@media (prefers-reduced-motion:reduce){.fr{display:none}.fin{animation:none;opacity:1}}';
+    '.fin{animation:on 1ms linear both}@keyframes on{from{opacity:0}to{opacity:1}}' +
+    '@media (prefers-reduced-motion:reduce){.fr{display:none}.fin{animation:none}}';
   const end = start + word.length * per + frames * frameMs;
   return { out, css, end };
 }
@@ -51,8 +51,8 @@ function banner() {
   tree(vox, 5, 5, 2, 5, 4, { t0: 320, seed: 'banner' });
   b += codeVoxels(vox, 11, 965, 166, { seed: 'banner' });
   const style = GROW_CSS + RAIN_CSS(H) + name.css +
-    '.cur{opacity:0;animation:blink 1s steps(1) 4 forwards}@keyframes blink{0%{opacity:1}50%{opacity:0}100%{opacity:1}}' +
-    '@media (prefers-reduced-motion:reduce){.cur{animation:none;opacity:1}}';
+    '.cur{animation:blink 1s steps(1) 4 both}@keyframes blink{0%{opacity:1}50%{opacity:0}100%{opacity:1}}' +
+    '@media (prefers-reduced-motion:reduce){.cur{animation:none}}';
   write('banner.svg', svg(W, H, b, 'Bryant Vo. I build the tools my clubs and teams run on: web apps, Mac apps, bots and the odd code tree.', { style, bg: C.ground }));
 }
 
