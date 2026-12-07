@@ -60,9 +60,9 @@ function banner() {
 const PROJECTS = [
   ['sycamore-live', 'SycaMore Live', ['Volunteer hours a school can check.', 'Rebuilt at Cal Hacks 13.0.'], 'next.js / postgres / three.js', 'tree', '#25a356'],
   ['org-system', 'The Org System', ['The member program and dashboard', 'De Anza PBL runs on.'], 'javascript / apps script / sheets', 'sunflower', '#ffd166'],
-  ['open-rooms', 'Open Rooms', ["A 3D map of De Anza's free", 'classrooms, now or every week.'], 'three.js / openstreetmap', 'bonsai', '#2fbf63'],
   ['magic-tree', 'Magic Tree', ['A 3D tree whose plot is a', 'scannable QR code. MIT licensed.'], 'react / three.js', 'tree', '#1f8a4a'],
   ['mycelium', 'Mycelium', ['Finds the deadlines hiding in', 'your messages. Stays on your Mac.'], 'python / macos / local-first', 'mushroom', '#c98a5b'],
+  ['lichen', 'Lichen', ['Your Claude usage, live in', "the MacBook's notch."], 'swift / swiftui / macos', 'bonsai', '#2fbf63'],
   ['infathomreel', 'InfathomReel', ['DM it an Instagram Reel and it', 'fact-checks the tool it names.'], 'next.js / instagram api / gemini', 'cactus', '#2fbf63'],
 ];
 
